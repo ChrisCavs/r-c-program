@@ -23,6 +23,10 @@ async function loadProgram() {
     draft.textContent = program.draftMessage || '';
     draft.hidden = !program.draftMessage;
     const picker = document.getElementById('section-picker');
+    const context = document.getElementById('program-context');
+    const contextHeading = document.getElementById('context-heading');
+    contextHeading.textContent = program.contextHeading || '';
+    context.hidden = !program.contextHeading || !events.some(event => event.context);
     const navigation = document.querySelector('.program-nav');
     navigation.hidden = events.length === 0;
     const updateNavHeight = () => {
@@ -36,7 +40,8 @@ async function loadProgram() {
       section.id = `section-${index + 1}`;
       const top = document.createElement('summary');
       top.className = 'event-top';
-      const title = document.createElement('h3');
+      const inContext = event.context && !context.hidden;
+      const title = document.createElement(inContext ? 'h4' : 'h3');
       title.textContent = event.title;
       top.append(title);
       if (event.time) {
@@ -59,27 +64,51 @@ async function loadProgram() {
         figure.append(image);
         const caption = document.createElement('figcaption');
         if (event.image.caption) caption.append(`${event.image.caption} `);
-        const source = document.createElement('a');
-        source.href = event.image.source;
-        source.textContent = `${event.image.creditLabel || 'Photo'}: ${event.image.author}`;
-        if (event.image.title) source.title = event.image.title;
-        caption.append(source, ' · ');
-        const license = document.createElement('a');
-        license.href = event.image.licenseUrl;
-        license.textContent = event.image.license;
-        caption.append(license);
+        if (event.image.source && event.image.licenseUrl) {
+          const source = document.createElement('a');
+          source.href = event.image.source;
+          source.textContent = `${event.image.creditLabel || 'Photo'}: ${event.image.author}`;
+          if (event.image.title) source.title = event.image.title;
+          caption.append(source, ' · ');
+          const license = document.createElement('a');
+          license.href = event.image.licenseUrl;
+          license.textContent = event.image.license;
+          caption.append(license);
+        }
         figure.append(caption);
         section.append(figure);
       }
       const paragraphs = event.paragraphs || (event.detail ? [event.detail] : []);
-      for (const text of paragraphs) {
-        const detail = document.createElement('p');
-        detail.className = 'event-detail';
-        detail.textContent = text;
-        section.append(detail);
+      for (const block of paragraphs) {
+        if (typeof block === 'string') {
+          const detail = document.createElement('p');
+          detail.className = 'event-detail';
+          detail.textContent = block;
+          section.append(detail);
+        } else if (block.heading) {
+          const heading = document.createElement(inContext ? 'h5' : 'h4');
+          heading.className = 'event-subheading';
+          heading.textContent = block.heading;
+          section.append(heading);
+        } else if (block.items) {
+          const list = document.createElement(block.ordered ? 'ol' : 'ul');
+          list.className = 'event-detail event-list';
+          for (const entry of block.items) {
+            const listItem = document.createElement('li');
+            if (typeof entry === 'string') {
+              listItem.textContent = entry;
+            } else {
+              const label = document.createElement('strong');
+              label.textContent = entry.label;
+              listItem.append(label, `: ${entry.text}`);
+            }
+            list.append(listItem);
+          }
+          section.append(list);
+        }
       }
       item.append(section);
-      document.getElementById('events').append(item);
+      document.getElementById(inContext ? 'context-events' : 'events').append(item);
       const option = document.createElement('option');
       option.value = section.id;
       option.textContent = event.title;
@@ -93,7 +122,7 @@ async function loadProgram() {
       section.querySelector('summary').focus({ preventScroll: true });
     });
     const toggle = document.getElementById('toggle-sections');
-    const sections = [...document.querySelectorAll('#events details')];
+    const sections = [...document.querySelectorAll('.events details')];
     const updateToggle = () => {
       toggle.textContent = sections.every(section => section.open) ? 'Collapse all sections' : 'Expand all sections';
     };
