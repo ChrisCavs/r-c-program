@@ -5,7 +5,7 @@ The wedding program uses illustrations of ceremony traditions and devotional art
 | Program section | Artwork and source | Reuse and web preparation |
 | --- | --- | --- |
 | The Mandap — The Foundation | Custom ceremony illustration | Cropped to its own panel and compressed for the web. |
-| Vishnu and Lakshmi | Vishnu and Lakshmi on a lotus, supplied by the couple | Compressed for the web with the artwork’s original signature visible. |
+| Vishnu and Lakshmi | Vishnu and Lakshmi, supplied by the couple | Original WebP served as supplied. |
 | The Groom’s Entrance | Custom ceremony illustration | Cropped to its own panel and compressed for the web. |
 | Var Puja: The Groom’s Welcome | Custom ceremony illustration | Cropped to its own panel and compressed for the web. |
 | Kanya Aagman — The Bride’s Entrance | Custom ceremony illustration | Cropped to its own panel and compressed for the web. |
