@@ -16,6 +16,7 @@ Update `program.json`. The current content follows **Wedding Program Draft** in 
 - `draftMessage`: notice while planning; set to `""` when ready.
 - `contextHeading`: heading for background sections marked with `"context": true`.
 - `events`: ordered objects with `title`, optional `time`, and `paragraphs`. Each content block can be a paragraph string, a `{ "heading": "…" }` subheading, or an `{ "items": […] }` list. Set `"ordered": true` for a numbered list. List entries can be strings or `{ "label": "…", "text": "…" }` objects.
+- For inline formatting in welcome paragraphs, ceremony paragraphs, and list entries, use `{ "runs": [{ "text": "Ghee", "bold": true }, { "text": " represents clarity of intellect." }] }`. Use `"italic": true` for italics.
 - `people`: objects with `role` and `name` for the wedding party and other participants.
 
 For example, an event can look like `{ "title": "Processional", "paragraphs": ["Music and participants"] }`.

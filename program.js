@@ -1,5 +1,27 @@
 'use strict';
 
+function appendProgramText(element, content) {
+  if (typeof content === 'string') {
+    element.append(content);
+    return;
+  }
+
+  for (const run of content.runs) {
+    let node = document.createTextNode(run.text);
+    if (run.italic) {
+      const emphasis = document.createElement('em');
+      emphasis.append(node);
+      node = emphasis;
+    }
+    if (run.bold) {
+      const strong = document.createElement('strong');
+      strong.append(node);
+      node = strong;
+    }
+    element.append(node);
+  }
+}
+
 async function loadProgram() {
   try {
     const response = await fetch('program.json');
@@ -15,7 +37,7 @@ async function loadProgram() {
     for (const text of Array.isArray(program.welcome) ? program.welcome : [program.welcome]) {
       if (!text) continue;
       const paragraph = document.createElement('p');
-      paragraph.textContent = text;
+      appendProgramText(paragraph, text);
       welcome.append(paragraph);
     }
     const events = Array.isArray(program.events) ? program.events : [];
@@ -80,10 +102,10 @@ async function loadProgram() {
       }
       const paragraphs = event.paragraphs || (event.detail ? [event.detail] : []);
       for (const block of paragraphs) {
-        if (typeof block === 'string') {
+        if (typeof block === 'string' || block.runs) {
           const detail = document.createElement('p');
           detail.className = 'event-detail';
-          detail.textContent = block;
+          appendProgramText(detail, block);
           section.append(detail);
         } else if (block.heading) {
           const heading = document.createElement(inContext ? 'h5' : 'h4');
@@ -95,8 +117,8 @@ async function loadProgram() {
           list.className = 'event-detail event-list';
           for (const entry of block.items) {
             const listItem = document.createElement('li');
-            if (typeof entry === 'string') {
-              listItem.textContent = entry;
+            if (typeof entry === 'string' || entry.runs) {
+              appendProgramText(listItem, entry);
             } else {
               const label = document.createElement('strong');
               label.textContent = entry.label;

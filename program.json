@@ -14,8 +14,28 @@
       "title": "The Mandap — The Foundation",
       "context": true,
       "paragraphs": [
-        "The ceremonial altar, known as the mandap, is a space where the wedding ceremony unfolds. Traditionally supported by four pillars, the mandap represents the home and life the couple is about to build together.",
-        "The parents of both families are represented through these pillars, symbolizing their foundational support.",
+        {
+          "runs": [
+            {
+              "text": "The ceremonial altar, known as"
+            },
+            {
+              "text": " the mandap",
+              "italic": true
+            },
+            {
+              "text": ", is a space where the wedding ceremony unfolds. Traditionally supported by four pillars,"
+            },
+            {
+              "text": " the mandap",
+              "italic": true
+            },
+            {
+              "text": " represents the home and life the couple is about to build together."
+            }
+          ]
+        },
+        "The parents of both families are represented through these pillars, symbolizing their foundational support. ",
         "The four pillars also represent the four fundamental goals for a balanced life in Vedic philosophy:",
         {
           "items": [
@@ -50,27 +70,20 @@
       "title": "Vishnu and Lakshmi",
       "context": true,
       "paragraphs": [
-        "In Hindu tradition, the union of Lord Vishnu and Goddess Lakshmi is often viewed as an ideal model of marriage, representing two sides of a single reality. Together, they embody the forces that sustain harmony, abundance, and balance and reflect values such as mutual respect, devotion, patience, and shared responsibility.",
-        "Vishnu, the Preserver, represents consciousness, stability, and the responsibility of maintaining harmony in the universe. Lakshmi represents divine energy, prosperity, vitality, and nourishment, bringing life and abundance to all existence.",
-        "Together, they represent the harmony between consciousness and energy, between stability and vitality.",
-        "This unity can be understood through the imagery of the sun and its radiance. The sun cannot be separate from its light, just as the ocean cannot be separated from its waves. A wave may take on its own shape and movement, yet it remains an expression of the ocean from which it emerges. In the same way, Vishnu and Lakshmi represent distinct yet inseparable expressions of one continuous reality.",
+        "In Hindu tradition, the union of Lord Vishnu and Goddess Lakshmi is often viewed as an ideal model of marriage, representing two sides of a single reality. Together, they embody the forces that sustain harmony, abundance, and balance and reflect values such as mutual respect, devotion, patience, and shared responsibility. ",
+        "Vishnu, the Preserver, represents consciousness, stability, and the responsibility of maintaining harmony in the universe. Lakshmi represents divine energy, prosperity, vitality, and nourishment, bringing life and abundance to all existence. ",
+        "Together, they represent the harmony between consciousness and energy, between stability and vitality. ",
         "The groom is symbolically associated with Lord Vishnu, while the bride is honored as Goddess Lakshmi. The groom is called upon to cultivate steadiness, accountability, and a commitment to preserving harmony. The bride is honored as a source of abundance, extending beyond material prosperity to encompass compassion, generosity, sincerity, and contentment.",
-        "This is more than a symbolic honor; it is a reminder of the virtues and responsibilities that marriage calls upon each person to embody.",
+        "This unity can be understood through the imagery of the sun and its radiance. The sun cannot be separate from its light, just as the ocean cannot be separated from its waves. A wave may take on its own shape and movement, yet it remains an expression of the ocean from which it emerges. In the same way, Vishnu and Lakshmi represent distinct yet inseparable expressions of one continuous reality. ",
         "Just as the universe is sustained through the harmony of complementary forces, marriage brings two individuals together to create a world of their own. Their home becomes a small universe, shaped by their shared values, choices, traditions, and aspirations. Together, they become the stewards and co-creators of this world, responsible for nurturing its growth, maintaining its harmony, and filling it with love and abundance.",
-        "At its heart, this symbolism reminds the couple to recognize the divine potential within themselves and the sacredness in one another. To regard your partner as a reflection of the divine is to treat them with devotion, patience, kindness, and the utmost respect. It is also a reminder that such an honor carries responsibility: to ensure that your actions, decisions, and treatment of one another reflect the values you promise to uphold."
+        "At its heart, this symbolism reminds the couple to recognize the divine potential within themselves and the sacredness in one another. To regard your partner as a reflection of the divine is to treat them with devotion, patience, kindness, and the utmost respect. It is also a reminder that such an honor carries responsibility: to ensure that your actions, decisions, and treatment of one another reflect the values you promise to uphold.  "
       ],
       "image": {
-        "src": "assets/images/vishnu-lakshmi.jpg",
-        "alt": "A historic painting of Vishnu and Lakshmi seated together on a lotus.",
-        "width": 769,
-        "height": 1000,
-        "author": "Unknown author",
-        "title": "Vishnu Lakshmi.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Vishnu_Lakshmi.jpg",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "caption": "A historic depiction of Vishnu and Lakshmi, illustrating the deities discussed here. Illustrative image; resized for web.",
-        "creditLabel": "Artwork"
+        "src": "assets/images/vishnu-lakshmi-lotus.webp",
+        "alt": "Vishnu and Lakshmi sit together on a large pink lotus floating on water.",
+        "width": 413,
+        "height": 743,
+        "caption": "Vishnu and Lakshmi on a lotus."
       }
     },
     {
@@ -78,9 +91,35 @@
       "paragraphs": [
         "The groom's arrival marks the beginning of the wedding ceremony.",
         "Traditionally, the groom travels to the bride's home accompanied by family and friends, symbolizing the start of his journey toward marriage.",
-        "By his side is his Saibala, a young boy who serves as the groom’s guardian and protector.",
+        {
+          "runs": [
+            {
+              "text": "By his side is his "
+            },
+            {
+              "text": "Saibala",
+              "italic": true
+            },
+            {
+              "text": ", a young boy who serves as the groom’s guardian and protector."
+            }
+          ]
+        },
         "He also represents a younger reflection of the groom, symbolizing the different stages of life and the journey from childhood into adulthood.",
-        "We are delighted to have our nephew, Avery Jaikaran, carry forward this special tradition today."
+        {
+          "runs": [
+            {
+              "text": "We are delighted to have our nephew,"
+            },
+            {
+              "text": " Avery Jaikaran",
+              "bold": true
+            },
+            {
+              "text": ", carry forward this special tradition today."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/grooms-entrance.webp",
@@ -94,50 +133,107 @@
       "title": "Var Puja: The Groom’s Welcome",
       "paragraphs": [
         "In Hindu tradition, the groom's arrival is treated with great reverence, as welcoming him is also an act of honoring the divine within him. He is received with love, respect, and the highest form of hospitality.",
-        "His feet, hands, and face are washed as a gesture of welcome and purification. He is then offered a seat upon Kuśa grass, considered pure in Vedic tradition, symbolizing that he is now grounded and ready to start the ceremony.",
+        {
+          "runs": [
+            {
+              "text": "His feet, hands, and face are washed as a gesture of welcome and purification. He is then offered a seat upon "
+            },
+            {
+              "text": "Kuśa",
+              "italic": true
+            },
+            {
+              "text": " grass, considered pure in Vedic tradition, symbolizing that he is now grounded and ready to start the ceremony."
+            }
+          ]
+        },
         "Before he takes his seat, a bamboo plant is placed near it. Known for bending without breaking, bamboo reminds the couple to remain flexible and resilient as they navigate life together.",
         {
           "heading": "Receiving the Blessings"
         },
-        "The bride's father presents the groom with a leaf containing rice, flowers, coins, and water, symbolizing abundance, prosperity, and good fortune for the journey ahead. The groom receives it in his palms, bows, and sprinkles some of the offerings over his head. He is then offered water, which he sips three times as part of a purifying ritual.",
+        "The bride's father presents the groom with a leaf containing rice, flowers, coins, and water, symbolizing abundance, prosperity, and good fortune for the journey ahead. The groom receives it in his palms, bows down, and sprinkles some of the offerings over his head. He is then offered water, which he sips three times as part of a purifying ritual.",
         {
           "heading": "Madhuparka: A Sweet Welcome"
         },
-        "He is next offered Madhuparka, a traditional welcoming drink made of honey (sweetness), yogurt (nourishment), and ghee (purity). He is invited to taste it three times.",
+        {
+          "runs": [
+            {
+              "text": "He is next offered "
+            },
+            {
+              "text": "Madhuparka",
+              "italic": true
+            },
+            {
+              "text": ", a traditional welcoming drink made of honey (sweetness), yogurt (nourishment), and ghee (purity).  He is invited to taste it three times."
+            }
+          ]
+        },
         {
           "heading": "The Blessings of Both Fathers"
         },
         "Finally, the groom receives two leaves containing rice, flowers, and coins: one from his father and one from the bride's father. Together, these offerings represent their blessings and good wishes for his future. Receiving one from each father symbolizes the joining of both families.",
-        "Holding the offerings in closed hands, he brings them to his mouth, eyes, head, ears, and shoulders. This is a prayer for his senses and entire well-being:",
+        "Holding the offerings in closed hands, he brings them to his mouth, eyes, head, ears, and shoulders. This is a prayer for his senses and entire well being:",
         {
           "items": [
             {
-              "label": "Mouth",
-              "text": "May his words carry truth and kindness."
+              "runs": [
+                {
+                  "text": "Mouth:",
+                  "bold": true
+                },
+                {
+                  "text": " May his words carry truth and kindness."
+                }
+              ]
             },
             {
-              "label": "Eyes",
-              "text": "May he remain focused and always see the good in his partner."
+              "runs": [
+                {
+                  "text": "Eyes:",
+                  "bold": true
+                },
+                {
+                  "text": " May he remain focused and always see the good in his partner."
+                }
+              ]
             },
             {
-              "label": "Head",
-              "text": "May he have clarity, wisdom, and sound judgment."
+              "runs": [
+                {
+                  "text": "Head:",
+                  "bold": true
+                },
+                {
+                  "text": " May he have clarity, wisdom, and sound judgment."
+                }
+              ]
             },
             {
-              "label": "Ears",
-              "text": "May he listen with patience and understanding, and turn away from negativity."
+              "runs": [
+                {
+                  "text": "Ears:",
+                  "bold": true
+                },
+                {
+                  "text": " May he listen with patience and understanding, and turn away from negativity."
+                }
+              ]
             },
             {
-              "label": "Shoulders",
-              "text": "May he have the strength to protect, support, and carry the responsibilities of his new family."
+              "runs": [
+                {
+                  "text": "Shoulders:",
+                  "bold": true
+                },
+                {
+                  "text": " May he have the strength to protect, support, and carry the responsibilities of his new family."
+                }
+              ]
             }
           ]
         },
-        "He then crosses his arms over his chest, bringing both fathers' blessings close to his heart, carrying the love and support of both families as he enters marriage.",
-        {
-          "heading": "The Meaning Behind It All"
-        },
-        "From the moment he arrives, the groom is welcomed, grounded, nourished, and blessed. Each gesture prepares him for his journey ahead."
+        "He then crosses his arms over his chest, bringing both fathers' blessings close to his heart, carrying the love and support of both families as he enters marriage."
       ],
       "image": {
         "src": "assets/images/var-puja.webp",
@@ -151,7 +247,20 @@
       "title": "Kanya Aagman — The Bride’s Entrance",
       "paragraphs": [
         "Once the groom has been formally welcomed and takes his seat, the bride makes her entrance alongside her family and loved ones.",
-        "Adorned with symbols of protection and prosperity, her arrival represents warmth and light entering a new home. She carries a conch, a symbol of purity and divine blessing, traditionally used to announce new beginnings."
+        {
+          "runs": [
+            {
+              "text": "Adorned with symbols of protection and prosperity, her arrival represents warmth and light entering a new home. She carries a "
+            },
+            {
+              "text": "conch,",
+              "italic": true
+            },
+            {
+              "text": " a symbol of purity and divine blessing, traditionally used to announce new beginnings."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/brides-entrance.webp",
@@ -174,7 +283,34 @@
       "paragraphs": [
         "One of the most meaningful moments of the ceremony, when the bride's father places his daughter's hand into the groom's.",
         "As prayers are recited, the bride's brother pours water over the couple's joined hands, symbolizing the family's blessings flowing into their union.",
-        "Through this ritual, the father entrusts the groom to walk beside his daughter as they build a life together for the fulfillment of Dharma (righteousness), Artha (prosperity), and Kama (love).",
+        {
+          "runs": [
+            {
+              "text": "Through this ritual, the father entrusts the groom to walk beside his daughter as they build a life together in fulfillment of "
+            },
+            {
+              "text": "Dharma",
+              "italic": true
+            },
+            {
+              "text": " (righteousness),"
+            },
+            {
+              "text": " Artha ",
+              "italic": true
+            },
+            {
+              "text": "(prosperity), and "
+            },
+            {
+              "text": "Kama",
+              "italic": true
+            },
+            {
+              "text": " (love)."
+            }
+          ]
+        },
         "The groom, in turn, vows to honor and to never fail his daughter."
       ],
       "image": {
@@ -191,7 +327,7 @@
         "The bride’s shawl and the groom’s shawl are tied together by the eldest daughter-in-law of the family using betel nuts and rice.",
         "Rice is a staple food in many parts of the world, representing prosperity and abundance.",
         "Betel nuts, known for their strength and durability, symbolize stability and endurance.",
-        "Together, they express a wish for a marriage that remains strong and resilient through every season of life."
+        "Together, they express a wish for a marriage that remains strong and prosperous through every season of life."
       ],
       "image": {
         "src": "assets/images/tying-the-knot.webp",
@@ -208,39 +344,89 @@
         "Beyond his divine significance, Ganesha's form carries a deeper meaning. His elephant head symbolizes wisdom and discernment, while the small mouse he rides represents our restless desires and impulses. Together, they remind us to let wisdom guide our actions rather than allowing our impulses to lead.",
         "Vedic philosophy also teaches of the six inner enemies of the mind: desire, anger, greed, attachment, pride, and jealousy. These are obstacles that can cloud our judgment and prevent us from seeing beyond ourselves.",
         "As two individuals begin married life, they embark on a journey from \"I\" to \"we.\" Marriage asks us to look beyond our own wants, set aside pride, and make space for another's needs and feelings. While much of life has been spent growing as individuals, marriage invites us to grow in a new way: choosing understanding over ego, patience over anger, and love over self-interest.",
-        "The symbolism of Ganesha serves as a beautiful reminder that we need not be perfect. Rather, it is through recognizing and overcoming our inner obstacles that we make room for growth, allowing two individual lives to become one shared journey.",
-        "Respect is also paid to Mother Earth, expressing gratitude for the ground beneath our feet and for the nourishment and life that the earth provides through every season.",
-        "Lastly, respect is paid to Lakshmi."
+        "The symbolism of Ganesha serves as a beautiful reminder that we need not be perfect. Rather, it is through recognizing and overcoming our inner obstacles that we make room for growth, allowing two individual lives to become one shared journey."
       ],
       "image": {
-        "src": "assets/images/ganesha.webp",
-        "alt": "A painting of Ganesha riding his mouse or rat companion.",
-        "width": 480,
-        "height": 640,
-        "creditLabel": "Artwork",
-        "author": "Unknown artist",
-        "title": "Ganesh on his vahana, a mouse or rat (1910)",
-        "source": "https://commons.wikimedia.org/wiki/File:Ganesh_on_his_vahana,_a_mouse_or_rat;_bazaar_art,_1910.jpg",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        "src": "assets/images/ganesha-mouse.webp",
+        "alt": "Ganesha, in gold and orange garments, rides a dark mouse against an ornate floral background.",
+        "width": 736,
+        "height": 736,
+        "caption": "Ganesha and his mouse companion."
       }
     },
     {
       "title": "Agni Pradīpan — Lighting the Sacred Fire",
       "paragraphs": [
-        "At the center of the mandap, the fire, Agni, becomes the witness to the vows and promises made today.",
-        "As offerings are placed into the fire, \"Swaha\" is spoken, meaning \"I offer this.\" Following each offering, \"Idam Na Mama\" is recited, meaning \"This is not mine.\" Together, these words express a willingness to offer one's intentions, hopes, and prayers while releasing attachment to the outcomes. The idea is that the couple brings their hopes to the fire with sincerity but releases the expectation that life must unfold according to plans, leaving it up to the universe.",
+        {
+          "runs": [
+            {
+              "text": "At the center of the mandap, the fire, "
+            },
+            {
+              "text": "Agni",
+              "italic": true
+            },
+            {
+              "text": ", becomes the witness to the vows and promises made today."
+            }
+          ]
+        },
+        "As offerings are placed into the fire, \"Swaha\" is spoken, meaning \"I offer this.\" Following each offering, \"Idam Na Mama\" is recited, meaning \"This is not mine.\" Together, these words express a willingness to offer one's intentions, hopes, and prayers while releasing attachment to the outcomes.",
+        "The idea is that the couple brings their hopes to the fire with sincerity, rather than expectation.  They accept that life may not unfold according to their plans (and leave it up to the universe).",
         "Fire symbolizes purity and transformation—it consumes what is offered and transforms it into something new, symbolically burning away impurities and leaving behind what truly endures.",
         "Each offering carries its own symbolism:",
         {
           "items": [
-            "Ghee represents clarity of intellect.",
-            "Samagri (herbs) represents the cleansing of negative thoughts.",
-            "Grains represent growth and abundance."
+            {
+              "runs": [
+                {
+                  "text": "Ghee",
+                  "bold": true
+                },
+                {
+                  "text": " represents clarity of intellect."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Samagri (herbs)",
+                  "bold": true
+                },
+                {
+                  "text": " represents the cleansing of negative thoughts."
+                }
+              ]
+            },
+            {
+              "runs": [
+                {
+                  "text": "Grains",
+                  "bold": true
+                },
+                {
+                  "text": " represent growth and abundance."
+                }
+              ]
+            }
           ]
         },
         "As the offerings disappear into the flames, they symbolize the burning away of anger, greed, pride, fear, and attachment—making space for greater wisdom, love, acceptance, and understanding.",
-        "For the bride and groom, Agni represents the journey of transformation, to give wholeheartedly, with sincerity and intention, while accepting that one cannot control every outcome."
+        {
+          "runs": [
+            {
+              "text": "For the bride and groom, "
+            },
+            {
+              "text": "Agni",
+              "italic": true
+            },
+            {
+              "text": " represents the journey of transformation, to give wholeheartedly, with sincerity and intention, while accepting that one cannot control every outcome."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/sacred-fire.webp",
@@ -268,7 +454,7 @@
     {
       "title": "Mangal Pheras — The Seven Sacred Circles",
       "paragraphs": [
-        "As the couple begins to walk around the fire, they embark on a journey of their own. The circular path represents the passage of time, the changing of seasons, and the turning of years. With each step comes growth and transformation.",
+        "As the couple begins to walk around the fire, they embark on a journey of their own. The circular path represents the passage of time — the changing of seasons, and the turning of years, with each step comes growth and transformation.",
         "For the first four rounds, the bride leads. These rounds symbolize her journey through life, from the innocence of childhood, through the discovery of adolescence, and into the fullness of womanhood.",
         "After the fourth round, she reaches a threshold of marriage — carrying all that has shaped her with which she steps into this new chapter.",
         "For the final three rounds, the groom takes the lead, accepting the responsibility of walking beside her, offering his support and protection as they begin this new chapter.",
@@ -295,28 +481,50 @@
     {
       "title": "Saptapadi — The Seven Steps",
       "paragraphs": [
-        "Saptapadi literally means “seven steps.”",
-        "Walking side by side, the bride and groom take seven steps together, each representing a shared vow. It is believed to transition the couple out of the stage of youth and education and step them directly into the stage of householding.",
-        "Together, the couple steps into married life side by side — not ahead of one another, not behind one another, but alongside one another.",
-        "According to the Vedas, the Saptapadi is the defining moment of the marriage. With the completion of the seventh step, the marriage is considered complete."
+        {
+          "runs": [
+            {
+              "text": "Saptapadi",
+              "italic": true
+            },
+            {
+              "text": " literally means "
+            },
+            {
+              "text": "“seven steps.”",
+              "bold": true
+            }
+          ]
+        },
+        "Walking side by side, the bride and groom take seven steps together, each representing a shared vow. They are believed to transition the couple out of the stages of youth and education, and into the stage of householding.",
+        {
+          "runs": [
+            {
+              "text": "According to the Vedas, the "
+            },
+            {
+              "text": "Saptapadi ",
+              "italic": true
+            },
+            {
+              "text": "is the defining moment of the marriage. With the completion of the seventh step, the marriage is considered complete."
+            }
+          ]
+        }
       ],
       "image": {
-        "src": "assets/images/saptapadi.webp",
-        "alt": "A cartoon bride and groom hold hands by the sacred fire as their guests look on.",
-        "width": 800,
-        "height": 800,
-        "creditLabel": "Illustration",
-        "author": "StockCake",
-        "title": "Sacred Wedding Ceremony",
-        "source": "https://stockcake.com/i/sacred-wedding-ceremony_3905370_1007290",
-        "license": "CC0",
-        "licenseUrl": "https://stockcake.com/info/license/"
+        "src": "assets/images/saptapadi-illustration.webp",
+        "alt": "Illustration of a bride and groom holding hands and walking side by side in a flower-decorated mandap.",
+        "width": 900,
+        "height": 900,
+        "caption": "Ceremony illustration."
       }
     },
     {
       "title": "The Seven Vows",
       "paragraphs": [
         {
+          "ordered": true,
           "items": [
             {
               "label": "Nourishment",
@@ -346,8 +554,7 @@
               "label": "Friendship",
               "text": "May we remain not only partners in marriage, but best friends for life."
             }
-          ],
-          "ordered": true
+          ]
         }
       ]
     },
@@ -356,8 +563,7 @@
       "paragraphs": [
         "Across ancient civilizations, including India, Egypt, Mesopotamia, and the Americas, the Sun has been revered as a source of life, providing warmth and nourishment to all living beings on Earth. It is also a symbol of light and clarity. As the Sun rises each morning, dispelling darkness and bringing light to the world, the couple seeks blessings for vitality, clear perception, and a century of shared health.",
         "The ceremony also acknowledges the Pole Star. To the human eye, it appears as a steady point in the night sky. For generations, travelers have looked to it for direction, relying on its constancy to guide them through unfamiliar paths and changing seasons.",
-        "Typically, as the groom points out the Pole Star, it becomes a symbol of the promise they make to one another: to remain a steady source of love, strength, and direction through life's uncertainties and changing seasons.",
-        "Life will bring darkness and uncertainty, but may they continue to bring light into each other's lives and always be a guiding presence for one another."
+        "Typically, the groom points out the Pole Star to the bride as a symbol of their promises: in darkness and uncertainty, they can be the light and guiding presence for one another."
       ],
       "image": {
         "src": "assets/images/surya-puja.webp",
@@ -379,15 +585,52 @@
       "title": "The Shift to the Left",
       "paragraphs": [
         "The bride now moves to the groom's left side, traditionally considered the side closest to his heart. Much like the exchange of \"I do\" in a Western wedding, this moment marks the culmination of their union. She is no longer simply standing beside him as his bride, but taking her place as his wife.",
-        "In Vedic philosophy, this moment carries a deeper symbolism. The groom represents stillness and stability, while the bride represents energy, warmth, and vitality. As she moves toward him while he remains still, the ritual reflects the meeting of these complementary forces in harmony."
-      ]
+        "In Vedic philosophy, this moment carries a deeper symbolism. As previously mentioned before, the groom represents stillness and stability, while the bride represents energy, warmth, and vitality. As she moves toward him while he remains still, the ritual reflects the meeting of these complementary forces in harmony."
+      ],
+      "image": {
+        "src": "assets/images/ardhanarishvara.webp",
+        "alt": "Ardhanarishvara, the combined form of Shiva and Parvati, stands on a lotus beside a bull and a lion.",
+        "width": 793,
+        "height": 1100,
+        "caption": "Ardhanarishvara, the combined form of Shiva and Parvati."
+      }
     },
     {
       "title": "Sindoor Daan",
       "paragraphs": [
-        "As the ceremony draws closer to its final blessings, the groom gently applies sindoor, a red powder, along the parting of the bride’s hair.",
+        {
+          "runs": [
+            {
+              "text": "As the ceremony draws closer to its final blessings, the groom gently applies "
+            },
+            {
+              "text": "sindoor",
+              "italic": true
+            },
+            {
+              "text": ", a red powder, along the parting of the bride’s hair."
+            }
+          ]
+        },
         "The color red carries deep meaning in Hindu tradition, representing love and devotion. Through this intimate gesture, the groom expresses a quiet vow of care, respect, protection, and responsibility, honoring the bride as his partner as they begin their journey together.",
-        "A little history: Evidence of the use of sindoor dates back thousands of years, with associations to ancient South Asian traditions reaching as far back as the Indus Valley Civilization."
+        {
+          "runs": [
+            {
+              "text": "A little history:",
+              "bold": true
+            },
+            {
+              "text": " Evidence of the use of "
+            },
+            {
+              "text": "sindoor",
+              "italic": true
+            },
+            {
+              "text": " dates back thousands of years, with associations to ancient South Asian traditions reaching as far back as the Indus Valley Civilization."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/sindoor-daan.webp",
@@ -402,7 +645,20 @@
       "paragraphs": [
         "The exchange of wedding rings is not originally part of Vedic rituals, but has become a common feature in modern Hindu weddings, influenced by global traditions and cultural exchange.",
         "The rings are often blessed with prayers or flowers before being exchanged.",
-        "And today, our nephew, Avery, has agreed to take on a double role and serve as our ring bearer."
+        {
+          "runs": [
+            {
+              "text": "And today, our nephew, "
+            },
+            {
+              "text": "Avery",
+              "bold": true
+            },
+            {
+              "text": ", has agreed to take on a double role and serve as our ring bearer."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/ring-exchange.webp",
@@ -415,10 +671,23 @@
     {
       "title": "Mangalsutra",
       "paragraphs": [
-        "The mangalsutra is a necklace given by the husband to his wife during the wedding ceremony, symbolizing unity and lifelong commitment.",
+        {
+          "runs": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "mangalsutra",
+              "bold": true
+            },
+            {
+              "text": " is a necklace given by the husband to his wife during the wedding ceremony, symbolizing unity and lifelong commitment."
+            }
+          ]
+        },
         "Traditionally crafted with gold and strung with black beads, it is worn close to the heart as a daily reminder that marriage is not built in a single moment, but through thousands of small acts of devotion over a lifetime.",
         "Gold is often associated with endurance and prosperity, while the black beads are associated with protection and well-being. In some philosophical interpretations, the combination of these elements also reflects the harmony of complementary energies within a marriage, representing the balance between feminine and masculine principles.",
-        "Like many Hindu wedding traditions, the symbolism of the mangalsutra varies across regions and communities. While its design and interpretations may differ, its central significance remains a reminder of the bond between a husband and a wife."
+        "Like many Hindu wedding traditions, the symbolism of the mangalsutra varies across regions and communities. While its design and interpretations may differ, its central significance remains a reminder of the bond between a husband and a wife. "
       ],
       "image": {
         "src": "assets/images/mangalsutra.webp",
@@ -432,8 +701,43 @@
       "title": "Varmala — The Exchange of Garlands",
       "paragraphs": [
         "The couple exchanges floral garlands, symbolizing mutual acceptance.",
-        "Derived from the Sanskrit words var (groom) and mala (garland), varmala literally refers to “the garland of the groom.”",
-        "The tradition is also connected to the practice of Swayamvara, where a bride would choose her partner by placing a garland around his neck — a gesture of agency, honor, and choice."
+        {
+          "runs": [
+            {
+              "text": "Derived from the Sanskrit words "
+            },
+            {
+              "text": "var",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": " (groom) and "
+            },
+            {
+              "text": "mala",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": " (garland), varmala literally refers to “the garland of the groom.”"
+            }
+          ]
+        },
+        {
+          "runs": [
+            {
+              "text": "The tradition is also connected to the practice of "
+            },
+            {
+              "text": "Swayamvara",
+              "bold": true
+            },
+            {
+              "text": ", where a bride would choose her partner by placing a garland around his neck — a gesture of agency and honor."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/varmala.webp",
@@ -451,7 +755,21 @@
     {
       "title": "Grihapravesh — Welcoming of the Bride",
       "paragraphs": [
-        "The bride bids farewell to her childhood home. As the couple departs, they are welcomed by the groom’s mother in Grihapravesh, symbolizing acceptance and the bride’s arrival into her new home."
+        {
+          "runs": [
+            {
+              "text": "The bride bids farewell to her childhood home. As the couple departs, they are welcomed by the groom’s mother in "
+            },
+            {
+              "text": "Grihapravesh",
+              "bold": true,
+              "italic": true
+            },
+            {
+              "text": ", symbolizing acceptance and the bride’s arrival into her new home."
+            }
+          ]
+        }
       ],
       "image": {
         "src": "assets/images/grihapravesh.webp",
