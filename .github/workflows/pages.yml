@@ -3,13 +3,7 @@ name: Publish wedding program
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: '45 15 5 12 *'
-    - cron: '7,21 16 5 12 *'
   workflow_dispatch:
-
-env:
-  PROGRAM_RELEASE_AT: '2026-12-05T16:00:00Z'
 
 permissions:
   contents: read
@@ -26,29 +20,14 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Wait for the release time on scheduled runs
-        if: github.event_name == 'schedule'
-        run: |
-          remaining=$(( $(date -u -d "$PROGRAM_RELEASE_AT" +%s) - $(date -u +%s) ))
-          if (( remaining > 0 )); then
-            sleep "$remaining"
-          fi
       - name: Assemble site
         run: |
           mkdir _site
-          cp styles.css _site/
-          release_epoch=$(date -u -d "$PROGRAM_RELEASE_AT" +%s)
-          if (( $(date -u +%s) < release_epoch )); then
-            sed "s|__PROGRAM_RELEASE_AT__|$PROGRAM_RELEASE_AT|g" launch.html > _site/index.html
-            cp countdown.js _site/
-          else
-            cp index.html program.js program.json _site/
-            cp -R assets _site/
-          fi
+          cp index.html styles.css program.js program.json _site/
+          if [ -d assets ]; then cp -R assets _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -171,4 +171,31 @@ async function loadProgram() {
   }
 }
 
-loadProgram();
+const launchPage = document.getElementById('launch-page');
+const programPage = document.getElementById('program-page');
+const launchTime = Date.parse(document.getElementById('launch-time').dateTime);
+const countdownUnits = [
+  [document.getElementById('launch-days'), 86400],
+  [document.getElementById('launch-hours'), 3600],
+  [document.getElementById('launch-minutes'), 60],
+  [document.getElementById('launch-seconds'), 1],
+];
+
+function updateCountdown() {
+  let remaining = Math.ceil((launchTime - Date.now()) / 1000);
+  if (remaining <= 0) {
+    launchPage.hidden = true;
+    programPage.hidden = false;
+    loadProgram();
+    return;
+  }
+
+  for (const [element, secondsPerUnit] of countdownUnits) {
+    element.textContent = String(Math.floor(remaining / secondsPerUnit)).padStart(2, '0');
+    remaining %= secondsPerUnit;
+  }
+  launchPage.hidden = false;
+  window.setTimeout(updateCountdown, 1000);
+}
+
+updateCountdown();

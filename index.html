@@ -6,10 +6,27 @@
     <meta name="theme-color" content="#f7f4ed">
     <meta name="description" content="Our wedding program. Thank you for celebrating with us.">
     <title>Our Wedding · The Program</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="program.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261205">
+    <script src="program.js?v=20261205" defer></script>
   </head>
   <body>
+    <main id="launch-page" class="launch" hidden>
+      <header class="welcome">
+        <div class="sprig" aria-hidden="true">❧</div>
+        <h1>Our wedding program</h1>
+        <div class="intro">
+          <p>Follow along with our wedding ceremony and discover the meaning behind each tradition.</p>
+          <p>Available <time id="launch-time" datetime="2026-12-05T16:00:00Z">Saturday, December 5 at 11:00 a.m. EST</time>.</p>
+        </div>
+      </header>
+      <div class="launch-countdown" role="timer" aria-label="Time until the wedding program opens">
+        <div><span id="launch-days"></span>Days</div>
+        <div><span id="launch-hours"></span>Hours</div>
+        <div><span id="launch-minutes"></span>Minutes</div>
+        <div><span id="launch-seconds"></span>Seconds</div>
+      </div>
+    </main>
+
     <nav class="program-nav" aria-label="Program sections" hidden>
       <div class="program-nav-inner">
         <div class="section-control">
@@ -19,7 +36,7 @@
         <button id="toggle-sections" type="button">Expand all sections</button>
       </div>
     </nav>
-    <main>
+    <main id="program-page" hidden>
       <header class="welcome">
         <p class="eyebrow">Together with our favorite people</p>
         <div class="sprig" aria-hidden="true">❧</div>
@@ -44,6 +61,6 @@
       </section>
       <footer><div class="sprig" aria-hidden="true">❧</div><p id="thanks">It means the world to have you here.</p><p class="eyebrow">With love &amp; gratitude</p></footer>
     </main>
-    <noscript><p class="fallback">Please enable JavaScript to view the latest program.</p></noscript>
+    <noscript><p class="fallback">Please enable JavaScript to view the countdown and wedding program.</p></noscript>
   </body>
 </html>
