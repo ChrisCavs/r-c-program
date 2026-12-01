@@ -4,6 +4,8 @@ A small, mobile-friendly website for our wedding program. No build tools, packag
 
 ## Preview locally
 
+Add `?preview=1` to the site URL to view the full program during the countdown. Anyone with that URL can preview it.
+
 From this directory, run `python3 -m http.server 8000 --bind 127.0.0.1` and open the local server in your browser. Use a server rather than opening the HTML file directly so that the program content can load.
 
 ## Edit the program

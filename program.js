@@ -24,7 +24,8 @@ function appendProgramText(element, content) {
 
 async function loadProgram() {
   try {
-    const response = await fetch('program.json');
+    const programUrl = preview ? `program.json?preview=${Date.now()}` : 'program.json';
+    const response = await fetch(programUrl);
     if (!response.ok) throw new Error(`Program request failed: ${response.status}`);
     const program = await response.json();
     for (const key of ['couple', 'occasion', 'thanks']) {
@@ -173,6 +174,7 @@ async function loadProgram() {
 
 const launchPage = document.getElementById('launch-page');
 const programPage = document.getElementById('program-page');
+const preview = new URLSearchParams(window.location.search).get('preview') === '1';
 const launchTime = Date.parse(document.getElementById('launch-time').dateTime);
 const countdownUnits = [
   [document.getElementById('launch-days'), 86400],
@@ -183,7 +185,7 @@ const countdownUnits = [
 
 function updateCountdown() {
   let remaining = Math.ceil((launchTime - Date.now()) / 1000);
-  if (remaining <= 0) {
+  if (preview || remaining <= 0) {
     launchPage.hidden = true;
     programPage.hidden = false;
     loadProgram();
