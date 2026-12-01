@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f4ed">
+    <meta name="description" content="Follow along with our wedding ceremony and discover the meaning behind each tradition.">
+    <title>Our Wedding · The Program</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="countdown.js" defer></script>
+  </head>
+  <body>
+    <main class="launch">
+      <header class="welcome">
+        <div class="sprig" aria-hidden="true">❧</div>
+        <h1>Our wedding program</h1>
+        <div class="intro">
+          <p>Follow along with our wedding ceremony and discover the meaning behind each tradition.</p>
+          <p>Available <time id="launch-time" datetime="__PROGRAM_RELEASE_AT__">Saturday, December 5 at 11:00 a.m. EST</time>.</p>
+        </div>
+      </header>
+      <div id="launch-countdown" class="launch-countdown" role="timer" aria-label="Time until the wedding program opens" hidden>
+        <div><span id="days"></span>Days</div>
+        <div><span id="hours"></span>Hours</div>
+        <div><span id="minutes"></span>Minutes</div>
+        <div><span id="seconds"></span>Seconds</div>
+      </div>
+      <p id="launch-status" role="status" class="launch-status" hidden>The program is opening. This page will update automatically.</p>
+    </main>
+  </body>
+</html>

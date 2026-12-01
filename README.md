@@ -38,4 +38,4 @@ Each section supports one optional `image` object. Include `src` pointing to a f
 3. The **Publish wedding program** workflow deploys every push to `main`; it can also be run manually from Actions.
 4. After a successful deployment, the expected site address is `https://chriscavs.github.io/r-c-program/` (unless a custom domain is configured).
 
-The workflow uploads the four public site files and the assets directory. No credentials belong in the site or program file.
+Before December 5, 2026 at 11:00 a.m. EST, the Pages workflow publishes the countdown page, its script, and the stylesheet. At the release time, GitHub Actions publishes the program and its assets. The countdown page checks for the program and opens it automatically once Pages finishes deploying. The release timestamp and scheduled runs are defined in `.github/workflows/pages.yml`.

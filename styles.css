@@ -51,6 +51,13 @@ footer { border-top: 1px solid var(--line); padding-top: 12px; }
 footer p { font-size: 17px; line-height: 1.7; }
 footer .eyebrow { margin-top: 28px; }
 .fallback { text-align: center; padding: 20px; }
+.launch { margin-block: clamp(24px, 8vh, 84px); padding-block: clamp(30px, 7vh, 64px); }
+.launch h1 { font-size: clamp(38px, 8vw, 62px); }
+.launch time { white-space: nowrap; }
+.launch-countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(4px, 2vw, 12px); margin: 28px auto 0; max-width: 460px; }
+.launch-countdown > div { border: 1px solid var(--line); border-radius: 3px; padding: 10px 2px; text-align: center; color: var(--muted); font: 14px/1.5 system-ui, sans-serif; }
+.launch-countdown span { display: block; color: var(--ink); font: clamp(24px, 6vw, 42px)/1.2 Georgia, 'Times New Roman', serif; font-variant-numeric: tabular-nums; }
+.launch-status { margin: 28px auto 0; color: var(--muted); font-size: 17px; line-height: 1.6; text-align: center; }
 [hidden] { display: none !important; }
 @media (max-width: 480px) { main { width: calc(100% - 24px); margin: 12px; padding: 44px 22px 28px; } .program { margin-top: 52px; } .program-nav { padding-right: 12px; padding-left: 12px; } .program-nav-inner { grid-template-columns: minmax(0, 1fr); gap: 6px; } .program-nav button { justify-self: end; min-height: 32px; padding: 4px 8px; font-size: 12px; } }
 @media print { .program-nav { display: none; } main { border: 0; width: 100%; margin: 0; padding: 12px; } .events > li { break-inside: avoid; } body { background: white; padding-top: 0; } }
