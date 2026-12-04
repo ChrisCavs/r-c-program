@@ -10,7 +10,7 @@ From this directory, run `python3 -m http.server 8000 --bind 127.0.0.1` and open
 
 ## Edit the program
 
-Update `program.json`. The current content follows **Wedding Program Draft** in Google Docs as of November 27, 2026. The section menu and expand-all button help guests follow the ceremony.
+Update `program.json`. The current content follows **Wedding Program Draft** in Google Docs as of December 3, 2026. The section menu and expand-all button help guests follow the ceremony.
 
 - `couple`: names or page title.
 - `occasion`: date and location; use `\n` for a new line.

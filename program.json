@@ -3,10 +3,8 @@
   "occasion": "",
   "welcome": [
     "Welcome, and thank you for joining us on such a special day. We are honored to begin this new chapter surrounded by the people we love most.",
-    "Hindu wedding ceremonies are deeply rooted in ancient Vedic traditions and philosophy, with each ritual carrying its own symbolism and blessings. We've created this little guide to help you follow along and discover the stories behind each tradition.",
-    "Our hope is that it helps you stay engaged and experience the ceremony on a deeper level.",
-    "A small heads-up: our ceremony will last approximately three hours, so get comfortable! There will be plenty of opportunities to practice sitting and standing :)",
-    "By the end, you’ll not only witness a marriage, but also earn bragging rights for completing the full experience.",
+    "In Sanatan Dharma (meaning \"eternal law\" or \"eternal duty\"), wedding ceremonies are deeply rooted in ancient Vedic traditions and philosophy. Each ritual carries its own complexities and symbolism, and is intended to impart different blessings on the couple.",
+    "We've created this little guide to help you follow along and discover the stories behind each tradition. Our hope is that it helps you stay engaged and experience the ceremony on a deeper level.",
     "Enjoy the journey, and thank you for being part of it."
   ],
   "events": [
@@ -70,7 +68,7 @@
       "title": "Vishnu and Lakshmi",
       "context": true,
       "paragraphs": [
-        "In Hindu tradition, the union of Lord Vishnu and Goddess Lakshmi is often viewed as an ideal model of marriage, representing two sides of a single reality. Together, they embody the forces that sustain harmony, abundance, and balance and reflect values such as mutual respect, devotion, patience, and shared responsibility. ",
+        "In Sanatan Dharma, the union of Lord Vishnu and Goddess Lakshmi is often viewed as an ideal model of marriage, representing two sides of a single reality. Together, they embody the forces that sustain harmony, abundance, and balance and reflect values such as mutual respect, devotion, patience, and shared responsibility.",
         "Vishnu, the Preserver, represents consciousness, stability, and the responsibility of maintaining harmony in the universe. Lakshmi represents divine energy, prosperity, vitality, and nourishment, bringing life and abundance to all existence. ",
         "Together, they represent the harmony between consciousness and energy, between stability and vitality. ",
         "The groom is symbolically associated with Lord Vishnu, while the bride is honored as Goddess Lakshmi. The groom is called upon to cultivate steadiness, accountability, and a commitment to preserving harmony. The bride is honored as a source of abundance, extending beyond material prosperity to encompass compassion, generosity, sincerity, and contentment.",
@@ -132,7 +130,7 @@
     {
       "title": "Var Puja: The Groom’s Welcome",
       "paragraphs": [
-        "In Hindu tradition, the groom's arrival is treated with great reverence, as welcoming him is also an act of honoring the divine within him. He is received with love, respect, and the highest form of hospitality.",
+        "The groom's arrival is treated with great reverence, as welcoming him is also an act of honoring the divine within him. He is received with love, respect, and the highest form of hospitality.",
         {
           "runs": [
             {
@@ -275,7 +273,7 @@
       "paragraphs": [
         "As the bride and groom look at each other, three prayers are recited in honor of the groom's lineage, followed by three prayers honoring the bride's. During this time, the couple is invited to remember those who came before them and hold their memories close.",
         "This ritual honors the generations whose sacrifices and contributions have shaped the lives of the couple. As two lineages come together, the couple acknowledges the family histories and traditions they carry forward while beginning a new chapter of their own.",
-        "Following the prayers, the fathers shower the couple with flowers, offering their blessings and good wishes for the couple."
+        "Following the prayers, the fathers shower the couple with flowers, offering their blessings and good wishes."
       ]
     },
     {
@@ -340,8 +338,8 @@
     {
       "title": "Ganesh Puja (Prayer)",
       "paragraphs": [
-        "Hindu ceremonies traditionally begin by honoring Lord Ganesha, the remover of obstacles and the patron of new beginnings.",
-        "Beyond his divine significance, Ganesha's form carries a deeper meaning. His elephant head symbolizes wisdom and discernment, while the small mouse he rides represents our restless desires and impulses. Together, they remind us to let wisdom guide our actions rather than allowing our impulses to lead.",
+        "Ceremonies in Sanatan Dharma traditionally begin by honoring Lord Ganesha, the remover of obstacles and the patron of new beginnings.",
+        "Ganesha's form carries a deeper meaning: his elephant head symbolizes wisdom and discernment, while the small mouse he rides represents our restless desires and impulses. Together, they remind us to let wisdom guide our actions rather than allowing our impulses to lead.",
         "Vedic philosophy also teaches of the six inner enemies of the mind: desire, anger, greed, attachment, pride, and jealousy. These are obstacles that can cloud our judgment and prevent us from seeing beyond ourselves.",
         "As two individuals begin married life, they embark on a journey from \"I\" to \"we.\" Marriage asks us to look beyond our own wants, set aside pride, and make space for another's needs and feelings. While much of life has been spent growing as individuals, marriage invites us to grow in a new way: choosing understanding over ego, patience over anger, and love over self-interest.",
         "The symbolism of Ganesha serves as a beautiful reminder that we need not be perfect. Rather, it is through recognizing and overcoming our inner obstacles that we make room for growth, allowing two individual lives to become one shared journey."
@@ -372,7 +370,7 @@
           ]
         },
         "As offerings are placed into the fire, \"Swaha\" is spoken, meaning \"I offer this.\" Following each offering, \"Idam Na Mama\" is recited, meaning \"This is not mine.\" Together, these words express a willingness to offer one's intentions, hopes, and prayers while releasing attachment to the outcomes.",
-        "The idea is that the couple brings their hopes to the fire with sincerity, rather than expectation.  They accept that life may not unfold according to their plans (and leave it up to the universe).",
+        "The idea is that the couple brings their hopes to the fire with sincerity, rather than expectation. They accept that life may not unfold according to their plans (and leave it up to the universe).",
         "Fire symbolizes purity and transformation—it consumes what is offered and transforms it into something new, symbolically burning away impurities and leaving behind what truly endures.",
         "Each offering carries its own symbolism:",
         {
@@ -412,7 +410,7 @@
             }
           ]
         },
-        "As the offerings disappear into the flames, they symbolize the burning away of anger, greed, pride, fear, and attachment—making space for greater wisdom, love, acceptance, and understanding.",
+        "As the offerings disappear into the flames, they symbolize the burning away of anger, greed, pride, etc—making space for greater wisdom, love, acceptance, and understanding.",
         {
           "runs": [
             {
@@ -536,11 +534,11 @@
             },
             {
               "label": "Prosperity",
-              "text": "May we work together toward abundance, purpose, and stability."
+              "text": "May we work together toward abundance and stability."
             },
             {
               "label": "Family",
-              "text": "May we honor our families, traditions, and the love that brought us here."
+              "text": "May we honor our families, traditions, and their love."
             },
             {
               "label": "Future & Family",
@@ -578,7 +576,8 @@
       "paragraphs": [
         "The groom places his hand upon the bride's heart, symbolizing the coming together of their hearts and the union of their inner worlds.",
         "The accompanying Vedic verse expresses his wish that their hearts and minds remain united, growing together in thought, purpose, and understanding. It represents a promise to share not only their joys and goals, but also their burdens and challenges.",
-        "The gesture of acknowledging the bride's heart can be understood as honoring the divine creative energy, vitality, and warmth that she brings to the union, symbolizing emotional unity and the intention to walk through life in deep awareness of one another."
+        "The gesture of acknowledging the bride's heart can be understood as honoring the divine creative energy, vitality, and warmth that she brings to the union.",
+        "The gesture symbolizes emotional unity and the intention to walk through life in deep awareness of one another."
       ]
     },
     {
@@ -612,7 +611,7 @@
             }
           ]
         },
-        "The color red carries deep meaning in Hindu tradition, representing love and devotion. Through this intimate gesture, the groom expresses a quiet vow of care, respect, protection, and responsibility, honoring the bride as his partner as they begin their journey together.",
+        "The color red carries deep meaning in Sanatan Dharma, representing love and devotion. Through this intimate gesture, the groom expresses a quiet vow of care, respect, protection, and responsibility, honoring the bride as his partner as they begin their journey together.",
         {
           "runs": [
             {
@@ -643,7 +642,7 @@
     {
       "title": "Exchange of Wedding Rings (Modern Addition)",
       "paragraphs": [
-        "The exchange of wedding rings is not originally part of Vedic rituals, but has become a common feature in modern Hindu weddings, influenced by global traditions and cultural exchange.",
+        "The exchange of wedding rings is not originally part of Vedic rituals, but has become a common feature in modern weddings, influenced by global traditions and cultural exchange.",
         "The rings are often blessed with prayers or flowers before being exchanged.",
         {
           "runs": [
@@ -687,7 +686,7 @@
         },
         "Traditionally crafted with gold and strung with black beads, it is worn close to the heart as a daily reminder that marriage is not built in a single moment, but through thousands of small acts of devotion over a lifetime.",
         "Gold is often associated with endurance and prosperity, while the black beads are associated with protection and well-being. In some philosophical interpretations, the combination of these elements also reflects the harmony of complementary energies within a marriage, representing the balance between feminine and masculine principles.",
-        "Like many Hindu wedding traditions, the symbolism of the mangalsutra varies across regions and communities. While its design and interpretations may differ, its central significance remains a reminder of the bond between a husband and a wife. "
+        "Like many Vedic wedding traditions, the symbolism of the mangalsutra varies across regions and communities. While its design and interpretations may differ, its central significance remains a reminder of the bond between a husband and a wife."
       ],
       "image": {
         "src": "assets/images/mangalsutra.webp",
